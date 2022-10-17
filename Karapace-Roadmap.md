@@ -7,7 +7,7 @@ Few things to note:
 - This roadmap is not tracker but a guide 
 - Tracking will be done via issues and milestones in the project 
 - This roadmap has several stages: 
-  - Now - current (approx. 1 month delivery) 
+  - Now - current (<1 month delivery) 
   - Next - upcoming high-prio work (approx. 3 months out) 
   - Consider - high confidence priority considerations (min. 6 months out) 
 
